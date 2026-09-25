@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sai Akhil Yeluri · SAP BTP & Integration Engineer</title>
+  <meta name="description" content="Sai Akhil Yeluri: Senior SAP BTP & Integration Engineer. Experience, projects, skills and certifications." />
+  <meta name="theme-color" content="#05060a" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%2305060a'/><text x='16' y='22' font-family='monospace' font-size='16' font-weight='700' text-anchor='middle' fill='%2300f0ff'>&gt;_</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="importmap">
+    { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js" } }
+  </script>
+</head>
+<body>
+  <canvas id="scene" aria-hidden="true"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="progress" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a class="logo" href="#home"><span class="accent">&gt;_</span> <span data-bind="shortName"></span></a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav-links">
+      <a href="#about"><span class="num">01.</span>about</a>
+      <a href="#experience"><span class="num">02.</span>experience</a>
+      <a href="#projects"><span class="num">03.</span>projects</a>
+      <a href="#skills"><span class="num">04.</span>skills</a>
+      <a href="#contact"><span class="num">05.</span>contact</a>
+      <a class="btn btn-ghost btn-sm" data-href="resume" target="_blank" rel="noopener">resume</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-inner">
+        <p class="mono kicker"><span class="accent">$</span> whoami</p>
+        <h1 class="hero-name glitch" data-bind="name"></h1>
+        <p class="hero-role mono">
+          <span class="accent-2">&lt;</span><span class="typed"></span><span class="caret">|</span><span class="accent-2">/&gt;</span>
+        </p>
+        <p class="hero-tagline" data-bind="tagline"></p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#projects">view my work</a>
+          <a class="btn btn-ghost" href="#contact">get in touch</a>
+        </div>
+      </div>
+      <a class="scroll-hint mono" href="#about">scroll <span>↓</span></a>
+    </section>
+
+    <section id="about" class="section">
+      <h2 class="section-title"><span class="num">01.</span> about_me</h2>
+      <div class="about-grid">
+        <div class="photo-card reveal tilt">
+          <div class="photo-frame"><div class="photo" id="photo"></div></div>
+          <div class="photo-meta mono">
+            <span class="dot"></span> available for opportunities
+            <div class="muted" data-bind="location"></div>
+          </div>
+        </div>
+        <div class="about-text reveal">
+          <div id="about-paras"></div>
+          <div class="stats" id="stats"></div>
+          <div class="terminal">
+            <div class="term-bar"><i></i><i></i><i></i><span>~/about.json</span></div>
+            <pre class="term-body" id="about-json"></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="section">
+      <h2 class="section-title"><span class="num">02.</span> experience</h2>
+      <ol class="timeline" id="timeline"></ol>
+    </section>
+
+    <section id="projects" class="section">
+      <h2 class="section-title"><span class="num">03.</span> projects</h2>
+      <div class="project-grid" id="projects-grid"></div>
+    </section>
+
+    <section id="skills" class="section">
+      <h2 class="section-title"><span class="num">04.</span> skills</h2>
+      <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+      <div class="skill-grid" id="skills-grid"></div>
+      <h3 class="sub-title mono">// certifications &amp; education</h3>
+      <div class="cert-grid" id="certs"></div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <h2 class="section-title"><span class="num">05.</span> contact</h2>
+      <div class="terminal contact-term reveal">
+        <div class="term-bar"><i></i><i></i><i></i><span>~/contact.sh</span></div>
+        <div class="term-body">
+          <p><span class="accent">$</span> ./say-hello.sh</p>
+          <h3 class="contact-head">Let's build something <span class="grad">great</span>.</h3>
+          <p class="muted">My inbox is always open. Whether it's a role, a project, or just a hello, I'll get back to you.</p>
+          <div class="contact-links" id="contact-links"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer mono">
+    <span>designed &amp; built by <span data-bind="name"></span></span>
+    <span class="muted">© <span id="year"></span> · three.js + a lot of ☕</span>
+  </footer>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
