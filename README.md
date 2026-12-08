@@ -20,14 +20,16 @@ node dev-server.mjs
 
 Then open http://localhost:5173.
 
-## Deploy on Render (free)
+## Deploy on Cloudflare Pages (free)
 
-1. Push this folder to a new GitHub repo.
-2. In Render: **New**, then **Blueprint**, and pick the repo. `render.yaml` sets it up as a
-   **Static Site** (free, and it doesn't sleep like the web service plan does).
-3. Every push to `main` redeploys automatically.
+1. In the Cloudflare dashboard: **Workers & Pages**, then **Create**, then **Pages**, then
+   **Connect to Git**, and pick this repo.
+2. Production branch: `main`. Framework preset: **None**. Build command: empty.
+   Build output directory: `/`.
+3. Every push to `main` redeploys automatically. Other branches get preview URLs.
 
-For a custom domain, open the site in Render, then go to **Settings** and **Custom Domains**.
+`_headers` sets the response headers. For a custom domain, open the project and go to
+**Custom domains**.
 
 ## Files
 
@@ -38,4 +40,5 @@ For a custom domain, open the site in Render, then go to **Settings** and **Cust
 | `styles.css` | Look and layout |
 | `main.js` | Renders content, typing effect, scroll reveals, card tilt |
 | `scene.js` | The 3D background |
-| `dev-server.mjs` | Local preview only (Render doesn't use it) |
+| `dev-server.mjs` | Local preview only (Cloudflare doesn't use it) |
+| `_headers` | Response headers for Cloudflare Pages |
